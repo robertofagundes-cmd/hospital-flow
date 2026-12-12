@@ -72,7 +72,7 @@ Também desenvolvi um app de monitoramento remoto de sintomas para pacientes onc
 
 ## Contato
 
-- **LinkedIn:** [seu link aqui]
-- **E-mail:** [seu e-mail aqui]
+- **LinkedIn:** (https://www.linkedin.com/in/roberto-fagundesoficial/)
+- **E-mail:** eu.robertolopes@gmail.com
 
 Demonstração ao vivo sob agendamento.
