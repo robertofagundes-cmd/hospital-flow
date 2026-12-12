@@ -5,6 +5,7 @@
 O Hospital Flow mostra onde está cada paciente, há quanto tempo ele está em cada setor e quem registrou cada passagem. O sistema roda num computador do próprio hospital, na rede interna, e os dados dos pacientes não saem de lá.
 
 > 🔒 O código-fonte é privado, porque o Hospital Flow é um produto comercial. Este repositório apresenta o projeto. Para uma demonstração ao vivo ou para conversar sobre o código, entre em contato (veja o fim da página).
+> ### ▶️ [Veja a apresentação animada do Hospital Flow](https://robertofagundes-cmd.github.io/hospital-flow/apresentacao.html)
 
 <!-- Coloque aqui um print do painel principal: ![Painel](docs/painel.png) -->
 
@@ -33,17 +34,9 @@ Criei o Hospital Flow a partir de quase 20 anos de experiência como técnico de
 | **Fluxo configurável** | Serve para centro cirúrgico, endoscopia, hemodinâmica ou day clinic |
 | **Apoio à acreditação** | Organiza as evidências do fluxo cirúrgico para ONA e Qmentum: indicadores, rastreabilidade e ciclo de melhoria |
 
-## Telas
+## Veja funcionando
 
-<!-- Substitua pelos seus prints. Sugestão: crie a pasta docs/ no repositório e envie as imagens para ela. -->
-
-| Painel principal | Modo TV |
-|---|---|
-| ![Painel](docs/painel.png) | ![Modo TV](docs/modo-tv.png) |
-
-| Tela da Recepção | Análises |
-|---|---|
-| ![Recepção](docs/recepcao.png) | ![Análises](docs/analises.png) |
+A apresentação animada mostra o sistema tela por tela: **[abrir a apresentação](https://robertofagundes-cmd.github.io/hospital-flow/apresentacao.html)**.
 
 ## Segurança e LGPD
 
